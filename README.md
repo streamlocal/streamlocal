@@ -8,4 +8,4 @@
 
 ### Open Source
 - Contributed Windows client reliability and security fixes to [**Freefall**](https://github.com/walidboulanouar/freefall) (Open AI Skydive open source alternative.)
-
+- Contributed Rust CLI and agent safety fixes to [**sleepytoken**](https://github.com/erkamyaman/sleepytoken)
