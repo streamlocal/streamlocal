@@ -1,6 +1,3 @@
-# Hi, I'm Alex Kuszewski
-
-I build native desktop tools and utilities for macOS and Windows.
 
 ### Projects
 - [**Ampere**](https://github.com/streamlocal/Ampere) — Go power-consumption and per-process temperature monitor (distributed via [homebrew-tap](https://github.com/streamlocal/homebrew-tap))
@@ -11,5 +8,3 @@ I build native desktop tools and utilities for macOS and Windows.
 ### Open Source
 - Contributed Windows client reliability and security fixes to [**Freefall**](https://github.com/walidboulanouar/freefall) (Rust & Python)
 
-### Languages
-Go · Swift · C# · TypeScript · Rust · Python
