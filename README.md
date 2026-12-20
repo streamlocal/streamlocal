@@ -1,4 +1,4 @@
-![Moonrise over layered blue mountains](./assets/dusk.svg)
+![Interwoven strands of blue, coral and violet light](./assets/silk.svg)
 
 ### Selected projects
 
