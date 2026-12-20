@@ -7,6 +7,7 @@
 
 
 ### Open Source
-- Contributed Windows client reliability to [**Freefall**](https://github.com/walidboulanouar/freefall) (Open AI Skydive open source alternative.)
-- Contributed Rust CLI and agent sustainability fixes to [**sleepytoken**](https://github.com/erkamyaman/sleepytoken)
-- Submitted [four pull requests](https://github.com/Leonxlnx/cinetic/pulls?q=is%3Apr+author%3Astreamlocal) to [**Cinetic**](https://github.com/Leonxlnx/cinetic) to improve audio track selection, frame accuracy, video previews and project upgrades.
+
+- [**sleepytoken**](https://github.com/erkamyaman/sleepytoken) — Four of my fixes have been merged, covering [schedule summaries](https://github.com/erkamyaman/sleepytoken/pull/546), [report paths](https://github.com/erkamyaman/sleepytoken/pull/545), [duplicate pins](https://github.com/erkamyaman/sleepytoken/pull/544) and [Copilot publishing restrictions](https://github.com/erkamyaman/sleepytoken/pull/543).
+- [**Freefall**](https://github.com/walidboulanouar/freefall) — I have three fixes open for [clicking and scrolling in covered windows](https://github.com/walidboulanouar/freefall/pull/795), [Windows input monitoring](https://github.com/walidboulanouar/freefall/pull/803) and [localhost connections](https://github.com/walidboulanouar/freefall/pull/804). I closed [a fourth PR](https://github.com/walidboulanouar/freefall/pull/811) after the same fix landed upstream.
+- [**Cinetic**](https://github.com/Leonxlnx/cinetic) — My four open PRs cover [audio track selection](https://github.com/Leonxlnx/cinetic/pull/35), [finding the right frame by timestamp](https://github.com/Leonxlnx/cinetic/pull/36), [video previews](https://github.com/Leonxlnx/cinetic/pull/37) and [updating existing projects](https://github.com/Leonxlnx/cinetic/pull/38).
