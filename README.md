@@ -1,4 +1,4 @@
-![Moonrise over layered blue mountains](./assets/stream.svg)
+![Moonrise over layered blue mountains](./assets/moonrise.svg)
 
 ### Selected projects
 
