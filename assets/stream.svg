@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 248" width="1080" height="248">
+<title>streamlocal — Apps, tools and open source</title>
+<defs>
+  <clipPath id="edge"><rect width="1080" height="248" rx="22"/></clipPath>
+  <radialGradient id="sky" cx="80%" cy="56%" r="65%"><stop stop-color="#182e62"/><stop offset=".62" stop-color="#101937"/><stop offset="1" stop-color="#090f1c"/></radialGradient>
+  <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="465" x2="1080">
+    <stop stop-color="#338aff" stop-opacity="0"/><stop offset=".29" stop-color="#51dbff"/><stop offset=".57" stop-color="#5088ff"/><stop offset=".86" stop-color="#b498ff"/><stop offset="1" stop-color="#757aff"/>
+  </linearGradient>
+  <g id="wave" fill="none" stroke-width="1.25">
+    <path d="M445 190 C640 200 675 -80 832 85 S1010 310 1160 -100"/>
+    <path d="M445 192 C640 195 675 -70 832 87 S1010 299 1160 -92"/>
+    <path d="M445 194 C640 190 675 -60 832 90 S1010 289 1160 -84"/>
+    <path d="M445 196 C640 185 675 -51 832 93 S1010 278 1160 -76"/>
+    <path d="M445 198 C640 180 675 -41 832 96 S1010 268 1160 -68"/>
+    <path d="M445 201 C640 175 675 -32 832 99 S1010 257 1160 -61"/>
+    <path d="M445 203 C640 170 675 -22 832 101 S1010 247 1160 -53"/>
+    <path d="M445 205 C640 165 675 -13 832 104 S1010 236 1160 -45"/>
+    <path d="M445 207 C640 160 675 -3 832 107 S1010 226 1160 -37"/>
+    <path d="M445 210 C640 156 675 6 832 110 S1010 216 1160 -30"/>
+    <path d="M445 212 C640 151 675 15 832 113 S1010 205 1160 -22"/>
+    <path d="M445 214 C640 146 675 25 832 116 S1010 195 1160 -14"/>
+    <path d="M445 216 C640 141 675 34 832 118 S1010 184 1160 -6"/>
+    <path d="M445 218 C640 136 675 44 832 121 S1010 174 1160 1"/>
+    <path d="M445 221 C640 131 675 53 832 124 S1010 163 1160 8"/>
+    <path d="M445 223 C640 126 675 63 832 127 S1010 153 1160 16"/>
+    <path d="M445 225 C640 121 675 72 832 130 S1010 142 1160 24"/>
+    <path d="M445 227 C640 116 675 82 832 132 S1010 132 1160 32"/>
+    <path d="M445 230 C640 112 675 92 832 135 S1010 122 1160 40"/>
+    <path d="M445 232 C640 107 675 101 832 138 S1010 111 1160 47"/>
+    <path d="M445 234 C640 102 675 111 832 141 S1010 101 1160 55"/>
+    <path d="M445 236 C640 97 675 120 832 144 S1010 90 1160 63"/>
+    <path d="M445 238 C640 92 675 130 832 147 S1010 80 1160 71"/>
+    <path d="M445 241 C640 87 675 139 832 149 S1010 69 1160 78"/>
+    <path d="M445 243 C640 82 675 149 832 152 S1010 59 1160 86"/>
+    <path d="M445 245 C640 77 675 158 832 155 S1010 48 1160 94"/>
+    <path d="M445 247 C640 72 675 168 832 158 S1010 38 1160 102"/>
+    <path d="M445 250 C640 68 675 178 832 161 S1010 28 1160 110"/>
+    <path d="M445 252 C640 63 675 187 832 164 S1010 17 1160 117"/>
+    <path d="M445 254 C640 58 675 197 832 166 S1010 7 1160 125"/>
+    <path d="M445 256 C640 53 675 206 832 169 S1010 -3 1160 133"/>
+    <path d="M445 258 C640 48 675 216 832 172 S1010 -13 1160 141"/>
+    <path d="M445 261 C640 43 675 225 832 175 S1010 -24 1160 148"/>
+    <path d="M445 263 C640 38 675 235 832 178 S1010 -34 1160 156"/>
+    <path d="M445 265 C640 33 675 244 832 180 S1010 -45 1160 164"/>
+    <path d="M445 267 C640 28 675 254 832 183 S1010 -55 1160 172"/>
+    <path d="M445 270 C640 24 675 264 832 186 S1010 -66 1160 180"/>
+    <path d="M445 272 C640 19 675 273 832 189 S1010 -76 1160 187"/>
+    <path d="M445 274 C640 14 675 283 832 192 S1010 -86 1160 195"/>
+    <path d="M445 276 C640 9 675 292 832 195 S1010 -97 1160 203"/>
+    <path d="M445 278 C640 4 675 302 832 197 S1010 -107 1160 211"/>
+    <path d="M445 281 C640 0 675 311 832 200 S1010 -118 1160 218"/>
+    <path d="M445 283 C640 -5 675 321 832 203 S1010 -128 1160 226"/>
+    <path d="M445 285 C640 -10 675 330 832 206 S1010 -139 1160 234"/>
+    <path d="M445 287 C640 -15 675 340 832 209 S1010 -149 1160 242"/>
+    <path d="M445 290 C640 -20 675 350 832 212 S1010 -160 1160 250"/>
+  </g>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .glint {animation: sweep 12s linear infinite}
+  @keyframes sweep {to {stroke-dashoffset:-960}}
+}
+</style>
+<g clip-path="url(#edge)">
+  <rect width="1080" height="248" fill="url(#sky)"/>
+  <use href="#wave" stroke="url(#ink)" opacity=".86"/>
+  <use href="#wave" class="glint" stroke="#bffaff" opacity=".36" stroke-dasharray="1 959" stroke-dashoffset="-250"/>
+  <text x="56" y="135" font-family="Inter,Arial,Helvetica,sans-serif" font-size="82" font-weight="700" letter-spacing="-4.5" fill="#f6f9ff">streamlocal<tspan fill="#66dbff">.</tspan></text>
+  <text x="61" y="181" font-family="monospace" font-size="18" letter-spacing="3" fill="#a2bce0">APPS, TOOLS &amp; OPEN SOURCE</text>
+</g>
+</svg>
