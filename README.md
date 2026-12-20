@@ -1,4 +1,4 @@
-![streamlocal — Apps, tools and open source](./assets/stream.svg)
+![Moonrise over layered blue mountains](./assets/stream.svg)
 
 ### Selected projects
 
